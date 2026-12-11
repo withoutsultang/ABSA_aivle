@@ -102,3 +102,7 @@ jupyter notebook
 - **다양한 모델 학습 경험:** BERT·RoBERTa 실습 흐름과 LoRA 적응 학습
 
 교육 과정의 제공 골격을 바탕으로 수행한 프로젝트입니다. 개인 수행 범위와 팀 작업은 [기여 문서](docs/CONTRIBUTIONS.md)에서 구분했습니다.
+
+## 합성 CSV로 시작하기
+
+저장소 루트에서 `python aspect_csv.py data/example.csv`를 실행하면 GPU 없이 원문별 속성 집계를 볼 수 있습니다. 파일 출력 예시는 [데이터 안내](data/README.md)를 참고하세요.
